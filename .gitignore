@@ -1,0 +1,23 @@
+# Ignore env config and sensitive files                                                                                                                            [0/4803]
+.env                                                                                   
+*.env                                       
+*.pem
+*.key
+*.crt
+
+# Ignore compiled files / bytecode
+__pycache__/
+*.pyc
+
+# Ignore output files
+output/
+*.json
+*.csv
+
+# Ignore system/IDE junk                                                              
+.DS_Store
+.vscode/
+
+# virtual environment
+.venv/
+venv/
