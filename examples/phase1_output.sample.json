@@ -1,0 +1,22 @@
+{
+  "text": "Example Portal Home  Documents  Policies  Links ...",
+  "links": [
+    {
+      "original": "/sites/example/Pages/Policies.aspx",
+      "full": "https://sharepoint.example.com/sites/example/Pages/Policies.aspx",
+      "text": "Policies"
+    },
+    {
+      "original": "#",
+      "full": "https://sharepoint.example.com#",
+      "text": "Turn on more accessible mode"
+    }
+  ],
+  "images": [
+    {
+      "original": "/sites/example/PublishingImages/logo.png",
+      "full": "https://sharepoint.example.com/sites/example/PublishingImages/logo.png"
+    }
+  ]
+}
+

@@ -18,20 +18,20 @@ PHASE1_PAGE_URL = os.getenv("PHASE1_PAGE_URL")
 
 SP_USER = os.getenv("SP_USER")
 SP_PASS = os.getenv("SP_PASS")
-DYN_GUID = os.getenv("DYN_GUID")
-DYN_ITEM_ID = os.getenv("DYN_ITEM_ID")
 
 auth = HttpNtlmAuth(SP_USER, SP_PASS)
-headers_html = { "Accept": "text/html" }
-headers_json = { "Accept": "application/json;odata=verbose" }
+headers_html = {"Accept": "text/html"}
+headers_json = {"Accept": "application/json;odata=verbose"}
 
 os.makedirs("output", exist_ok=True)
+
 
 # --- Helper to normalize relative URLs ---
 def normalize_url(href):
     if not href:
         return None
     return href if href.startswith("http") else f"{BASE_URL}{href}"
+
 
 # === PHASE 1: Scrape .aspx Page ===
 print("📄 Phase 1: Scraping .aspx page...")

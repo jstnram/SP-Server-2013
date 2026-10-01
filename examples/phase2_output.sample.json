@@ -1,0 +1,22 @@
+[
+  {
+    "guid": "00000000-0000-0000-0000-000000000001",
+    "item_id": 101,
+    "normalized": {
+      "file_url": "https://sharepoint.example.com/sites/example/Documents/example-policy.pdf",
+      "owl_link": null
+    },
+    "original_data": {
+      "__metadata": {
+        "type": "SP.FieldStringValues"
+      },
+      "Title": "Example policy document",
+      "FileLeafRef": "example-policy.pdf",
+      "FileRef": "/sites/example/Documents/example-policy.pdf",
+      "Status": "Active",
+      "Created": "1/1/2024 9:00 AM",
+      "Modified": "1/1/2025 9:00 AM",
+      "MetaInfo": "..."
+    }
+  }
+]
