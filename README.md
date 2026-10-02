@@ -1,4 +1,4 @@
-# SharePoint JSON Wrapper (Bonzai 2013 POC)
+# SharePoint JSON Wrapper (Bonzai 2013)
 
 Proof of concept for pulling content out of a legacy SharePoint 2013 site with no modern API access. It authenticates with NTLM, scrapes one page, then calls the SharePoint REST API for specific list items and saves everything as JSON with full URLs. (WIP)
 
